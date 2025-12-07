@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Coding Adventure with Alilo</title>
+    <style>
+        @media print {
+            body { margin: 0; }
+            @page { size: letter portrait; margin: 0.5in; }
+        }
+        
+        body {
+            font-family: 'Comic Sans MS', 'Chalkboard SE', 'Arial Rounded MT Bold', cursive, sans-serif;
+            max-width: 8.5in;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+        }
+        
+        .header {
+            text-align: center;
+            border: 5px solid #000;
+            padding: 15px;
+            background: white;
+            margin-bottom: 20px;
+        }
+        
+        .header h1 {
+            margin: 0;
+            font-size: 32px;
+            color: #000;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .header p {
+            margin: 5px 0 0 0;
+            font-size: 14px;
+        }
+        
+        .robot-section {
+            text-align: center;
+            margin: 20px 0;
+            border: 3px dashed #000;
+            padding: 15px;
+            background: white;
+        }
+        
+        .robot {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto;
+            border: 3px solid #000;
+            background: white;
+        }
+        
+        .vocab-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .vocab-card {
+            border: 4px solid #000;
+            padding: 15px;
+            background: white;
+            min-height: 120px;
+        }
+        
+        .vocab-card h2 {
+            margin: 0 0 10px 0;
+            font-size: 20px;
+            text-transform: uppercase;
+            border-bottom: 3px solid #000;
+            padding-bottom: 5px;
+        }
+        
+        .vocab-card p {
+            margin: 8px 0;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+        
+        .commands-section {
+            border: 4px solid #000;
+            padding: 15px;
+            background: white;
+            margin: 20px 0;
+        }
+        
+        .commands-section h2 {
+            text-align: center;
+            margin: 0 0 15px 0;
+            font-size: 22px;
+            text-transform: uppercase;
+        }
+        
+        .commands-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+        
+        .command-box {
+            border: 3px solid #000;
+            padding: 10px;
+            text-align: center;
+            background: white;
+            min-height: 80px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .arrow {
+            font-size: 48px;
+            font-weight: bold;
+            margin: 5px 0;
+        }
+        
+        .command-box p {
+            margin: 5px 0 0 0;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        
+        .practice-section {
+            border: 4px solid #000;
+            padding: 15px;
+            background: white;
+            margin: 20px 0;
+        }
+        
+        .practice-section h2 {
+            margin: 0 0 10px 0;
+            font-size: 18px;
+            text-transform: uppercase;
+        }
+        
+        .grid-area {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 5px;
+            margin: 10px 0;
+        }
+        
+        .grid-square {
+            border: 2px solid #000;
+            aspect-ratio: 1;
+            background: white;
+        }
+        
+        .steps-area {
+            margin-top: 10px;
+        }
+        
+        .step-line {
+            border: 2px solid #000;
+            padding: 8px;
+            margin: 5px 0;
+            background: white;
+            font-size: 14px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            padding: 10px;
+            border-top: 3px solid #000;
+        }
+        
+        .star {
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🤖 My Coding Adventure! 🤖</h1>
+        <p><strong>Name:</strong> _________________________ <strong>Date:</strong> _____________</p>
+    </div>
+
+    <div class="robot-section">
+        <p style="margin: 0 0 10px 0; font-size: 16px; font-weight: bold;">COLOR ALILO THE ROBOT!</p>
+        <svg class="robot" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <!-- Robot Body -->
+            <rect x="50" y="70" width="100" height="90" fill="white" stroke="black" stroke-width="3" rx="10"/>
+            
+            <!-- Robot Head -->
+            <rect x="60" y="30" width="80" height="50" fill="white" stroke="black" stroke-width="3" rx="8"/>
+            
+            <!-- Antenna -->
+            <line x1="100" y1="30" x2="100" y2="15" stroke="black" stroke-width="3"/>
+            <circle cx="100" cy="12" r="5" fill="white" stroke="black" stroke-width="2"/>
+            
+            <!-- Eyes -->
+            <circle cx="80" cy="50" r="8" fill="white" stroke="black" stroke-width="2"/>
+            <circle cx="120" cy="50" r="8" fill="white" stroke="black" stroke-width="2"/>
+            <circle cx="80" cy="50" r="4" fill="black"/>
+            <circle cx="120" cy="50" r="4" fill="black"/>
+            
+            <!-- Mouth -->
+            <path d="M 75 65 Q 100 72 125 65" fill="none" stroke="black" stroke-width="2"/>
+            
+            <!-- Control Panel -->
+            <rect x="70" y="90" width="60" height="40" fill="white" stroke="black" stroke-width="2" rx="5"/>
+            <circle cx="85" cy="105" r="6" fill="white" stroke="black" stroke-width="2"/>
+            <circle cx="100" cy="105" r="6" fill="white" stroke="black" stroke-width="2"/>
+            <circle cx="115" cy="105" r="6" fill="white" stroke="black" stroke-width="2"/>
+            <rect x="75" y="115" width="50" height="8" fill="white" stroke="black" stroke-width="2"/>
+            
+            <!-- Arms -->
+            <rect x="35" y="85" width="20" height="50" fill="white" stroke="black" stroke-width="3" rx="5"/>
+            <rect x="145" y="85" width="20" height="50" fill="white" stroke="black" stroke-width="3" rx="5"/>
+            
+            <!-- Wheels -->
+            <circle cx="75" cy="170" r="12" fill="white" stroke="black" stroke-width="3"/>
+            <circle cx="125" cy="170" r="12" fill="white" stroke="black" stroke-width="3"/>
+            <circle cx="75" cy="170" r="6" fill="white" stroke="black" stroke-width="2"/>
+            <circle cx="125" cy="170" r="6" fill="white" stroke="black" stroke-width="2"/>
+        </svg>
+    </div>
+
+    <div class="vocab-section">
+        <div class="vocab-card">
+            <h2>⭐ Algorithm</h2>
+            <p><strong>What it means:</strong></p>
+            <p>Step-by-step instructions</p>
+            <p>(Like a recipe!)</p>
+            <p><strong>Example:</strong> How to make a sandwich: get bread, add peanut butter, add jelly, close sandwich</p>
+        </div>
+        
+        <div class="vocab-card">
+            <h2>🔢 Sequence</h2>
+            <p><strong>What it means:</strong></p>
+            <p>The ORDER of steps</p>
+            <p>(Order matters!)</p>
+            <p><strong>Example:</strong> Put on socks BEFORE shoes, not after!</p>
+        </div>
+    </div>
+
+    <div class="commands-section">
+        <h2>🎮 Robot Commands (Color Each Arrow!)</h2>
+        <div class="commands-grid">
+            <div class="command-box">
+                <div class="arrow">↑</div>
+                <p>FORWARD</p>
+            </div>
+            <div class="command-box">
+                <div class="arrow">↓</div>
+                <p>BACKWARD</p>
+            </div>
+            <div class="command-box">
+                <div class="arrow">←</div>
+                <p>TURN LEFT</p>
+            </div>
+            <div class="command-box">
+                <div class="arrow">→</div>
+                <p>TURN RIGHT</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="practice-section">
+        <h2>✏️ Create Your Own Algorithm!</h2>
+        <p style="margin: 5px 0; font-size: 13px;">Draw a path from START (🤖) to the STAR (⭐) on the grid. Then write your commands!</p>
+        
+        <div class="grid-area">
+            <div class="grid-square" style="display: flex; align-items: center; justify-content: center; font-size: 24px;">🤖</div>
+            <div class="grid-square"></div>
+            <div class="grid-square"></div>
+            <div class="grid-square"></div>
+            <div class="grid-square"></div>
+            <div class="grid-square"></div>
+            <div class="grid-square"></div>
+            <div class="grid-square"></div>
+            <div class="grid-square"></div>
+            <div class="grid-square"></div>
+            <div class="grid-square"></div>
+            <div class="grid-square" style="display: flex; align-items: center; justify-content: center; font-size: 24px;">⭐</div>
+        </div>
+        
+        <div class="steps-area">
+            <div class="step-line">STEP 1: _________________________________</div>
+            <div class="step-line">STEP 2: _________________________________</div>
+            <div class="step-line">STEP 3: _________________________________</div>
+            <div class="step-line">STEP 4: _________________________________</div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p style="margin: 0; font-size: 16px;"><strong>I am a CODER!</strong> <span class="star">⭐⭐⭐</span></p>
+    </div>
+</body>
+</html>
